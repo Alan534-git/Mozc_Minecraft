@@ -1,0 +1,8 @@
+Manifest-Version: 1.0
+Specification-Title: mozcchatbridge
+Specification-Vendor: Apersico
+Specification-Version: 0.1.0
+Implementation-Title: Mozc Chat Bridge
+Implementation-Version: 0.1.0
+Implementation-Vendor: Apersico
+

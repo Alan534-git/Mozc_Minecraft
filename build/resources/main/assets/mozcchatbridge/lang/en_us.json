@@ -1,0 +1,6 @@
+{
+  "key.mozcchatbridge.toggle": "Toggle Mozc Chat Bridge",
+  "category.mozcchatbridge": "Mozc Chat Bridge",
+  "message.mozcchatbridge.enabled": "Mozc Chat Bridge enabled",
+  "message.mozcchatbridge.disabled": "Mozc Chat Bridge disabled"
+}

@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="mozcchatbridge"
+version="0.1.0"
+displayName="Mozc Chat Bridge"
+authors="Apersico"
+description='''Client-side romaji-to-hiragana chat bridge for Minecraft 1.20.1 Forge. It avoids native IME hooks so it can coexist with other chat mods.'''
+
+[[dependencies.mozcchatbridge]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.mozcchatbridge]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="CLIENT"
